@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12">
+<title>Google sous enquête — Dossier 3919</title>
+<style>
+:root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#283149;--text:#f4f6fb;--muted:#a6aec1;--red:#ff465d;--cyan:#67e5e2;--gold:#ffd477}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#282044 0,transparent 34%),radial-gradient(ellipse at 0% 40%,#142b39 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px max(5vw,20px);background:#090b12d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--red)}nav a{color:var(--muted);text-decoration:none;font-size:.9rem;margin-left:20px}nav a:hover{color:white}
+main{width:min(1100px,90%);margin:auto}.hero{padding:90px 0 55px;min-height:520px;display:grid;align-content:center}.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid #ff465d66;color:#ff8290;background:#ff465d12;padding:7px 12px;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.12em;width:max-content}.pulse{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red);animation:pulse 1.5s infinite}@keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
+h1{font-size:clamp(3rem,9vw,6.6rem);line-height:.96;letter-spacing:-.07em;margin:24px 0}h1 em{font-style:normal;color:var(--red)}.lead{max-width:670px;color:var(--muted);font-size:1.13rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:800;background:var(--red);color:white;box-shadow:0 8px 30px #ff465d30}.btn.alt{background:#ffffff08;border:1px solid var(--line);box-shadow:none;color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:12px 0 70px}.stat,.card{background:linear-gradient(145deg,#171d2cdd,#101522ee);border:1px solid var(--line);border-radius:20px;padding:22px}.stat strong{display:block;font-size:1.8rem}.stat small,.muted{color:var(--muted)}
+section{padding:36px 0 54px;scroll-margin-top:85px}.eyebrow{color:var(--cyan);font-size:.76rem;letter-spacing:.16em;font-weight:900;text-transform:uppercase}h2{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.04em;margin:8px 0 12px}.intro{color:var(--muted);max-width:720px;margin-bottom:25px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card h3{margin:0 0 8px;font-size:1.15rem}.card p{margin:8px 0;color:var(--muted)}.label{font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)}.label.warn{color:var(--gold)}.number{font-size:2.6rem;font-weight:950;letter-spacing:-.06em;color:var(--red)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.compare .card{position:relative;overflow:hidden}.compare .card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--red)}.compare .card:nth-child(2):before{background:var(--cyan)}
+.note{border:1px solid #ffd47755;background:#ffd4770d;border-radius:16px;padding:17px 19px;color:#f5dfb2}.note strong{color:var(--gold)}
+.steps{counter-reset:step;display:grid;gap:12px}.step{display:flex;gap:15px;align-items:flex-start;background:#ffffff06;border:1px solid var(--line);border-radius:15px;padding:17px}.step:before{counter-increment:step;content:counter(step,decimal-leading-zero);font-weight:950;color:var(--red);font-size:1.2rem}
+footer{border-top:1px solid var(--line);padding:30px 5%;color:var(--muted);text-align:center;font-size:.85rem}.sources a{color:var(--cyan);text-decoration:none}.sources a:hover{text-decoration:underline}
+.reveal{opacity:0;transform:translateY(18px);transition:.65s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:700px){nav .links{display:none}.stats,.grid,.compare{grid-template-columns:1fr}.hero{padding-top:65px;min-height:470px}.stat{padding:17px}}
+</style>
+</head>
+<body>
+<nav><div class="brand">DOSSIER<span>.</span>3919</div><div class="links"><a href="#faits">Les faits</a><a href="#comparaison">Comparaison</a><a href="#limites">Prudence</a><a href="#sources">Sources</a></div></nav>
+<main>
+<header class="hero">
+<div class="tag"><span class="pulse"></span> ENQUÊTE INDÉPENDANTE · DOSSIER 001</div>
+<h1>GOOGLE<br><em>SOUS ENQUÊTE.</em></h1>
+<p class="lead">Pourquoi le numéro 3919 apparaît-il dans des résultats Google pour des recherches formulées au sujet des femmes… mais aussi des hommes ? Nous examinons une observation, pas une accusation.</p>
+<div class="hero-actions"><a class="btn" href="#faits">Ouvrir le dossier ↓</a><a class="btn alt" href="#limites">Voir ce qu'on sait</a></div>
+</header>
+<div class="stats reveal">
+<div class="stat"><strong>3919</strong><small>Numéro observé dans les résultats</small></div>
+<div class="stat"><strong>2</strong><small>Formulations comparées dans l'enquête</small></div>
+<div class="stat"><strong>1</strong><small>Question à vérifier : la pertinence du résultat</small></div>
+</div>
+
+<section id="faits" class="reveal">
+<div class="eyebrow">01 / Le constat</div><h2>Ce que montrent les captures</h2>
+<p class="intro">Lors de nos recherches, le 3919 est apparu dans les résultats Google pour une recherche concernant une femme victime de violences et également pour une recherche concernant un homme victime de violences.</p>
+<div class="grid">
+<article class="card"><div class="label">Recherche A</div><h3>Femme victime de violences</h3><p>Le résultat observé présente le numéro <strong>3919</strong>.</p><div class="number">3919</div></article>
+<article class="card"><div class="label">Recherche B</div><h3>Homme victime de violences</h3><p>Le résultat observé présente également le numéro <strong>3919</strong>.</p><div class="number">3919</div></article>
+</div>
+</section>
+
+<section id="comparaison" class="reveal">
+<div class="eyebrow">02 / Comparaison</div><h2>Le point qui mérite vérification</h2>
+<p class="intro">Le 3919 est le numéro national d'écoute et d'orientation destiné aux femmes victimes de violences et à leur entourage. Son apparition dans une recherche formulée au sujet d'un homme soulève une question de pertinence et de contexte.</p>
+<div class="compare">
+<div class="card"><div class="label">Ce qu'on a observé</div><h3>Le même numéro apparaît</h3><p>Les captures rapportées dans cette enquête montrent le 3919 dans les deux recherches.</p></div>
+<div class="card"><div class="label warn">La question ouverte</div><h3>Pourquoi ce résultat ?</h3><p>Est-ce un résultat générique, une suggestion automatique ou un encadré affiché indépendamment du genre indiqué dans la recherche ?</p></div>
+</div>
+</section>
+
+<section id="limites" class="reveal">
+<div class="eyebrow">03 / Méthode</div><h2>Ce qu'on peut conclure — et pas conclure</h2>
+<div class="note"><strong>Important :</strong> voir le 3919 dans les deux recherches ne prouve pas, à lui seul, que Google discrimine les hommes ou qu'il cherche à les exclure. Cela montre seulement que ce résultat est apparu dans les captures examinées.</div>
+<div class="steps" style="margin-top:18px">
+<div class="step"><div><strong>Observation</strong><br><span class="muted">Le 3919 est visible dans les deux recherches rapportées.</span></div></div>
+<div class="step"><div><strong>Vérification nécessaire</strong><br><span class="muted">Reproduire les recherches dans les mêmes conditions, à la même période, et noter les mots exacts.</span></div></div>
+<div class="step"><div><strong>Conclusion prudente</strong><br><span class="muted">On peut parler d'un résultat qui mérite vérification, pas d'une preuve de discrimination intentionnelle.</span></div></div>
+</div>
+</section>
+
+<section id="sources" class="reveal sources">
+<div class="eyebrow">04 / Sources officielles</div><h2>Vérifier le rôle du 3919</h2>
+<div class="card">
+<h3>Service-Public.fr</h3>
+<p>Consulte la fiche officielle pour connaître le rôle et les conditions d'accès au 3919.</p>
+<a href="https://www.service-public.fr/particuliers/vosdroits/F12544" target="_blank" rel="noopener">Consulter Service-Public.fr ↗</a>
+<p style="margin-top:16px">Site officiel du dispositif :</p>
+<a href="https://arretonslesviolences.gouv.fr/" target="_blank" rel="noopener">arretonslesviolences.gouv.fr ↗</a>
+</div>
+</section>
+</main>
+<footer>GOOGLE SOUS ENQUÊTE · Dossier 3919<br>Une observation documentée. Des questions à vérifier. Pas de conclusion sans preuve.</footer>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
